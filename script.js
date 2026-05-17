@@ -30,7 +30,22 @@ function openModal() {
 const myLibrary = []
 
 
-function Books(book, author, page, status) {
+// function Books(book, author, page, status) {
+//     this.book = book
+//     this.author = author
+//     this.page = page
+//     this.status = status
+//     this.bookID =  uuidv4() 
+//     this.sayBook = function() { 
+//     }
+// }
+
+class Books {
+  #book;
+  #author;
+  #page;
+  #status ;
+  constructor(book, author, page, status) {
     this.book = book
     this.author = author
     this.page = page
@@ -38,6 +53,7 @@ function Books(book, author, page, status) {
     this.bookID =  uuidv4() 
     this.sayBook = function() { 
     }
+  }
 }
 
 
